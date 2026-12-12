@@ -119,6 +119,7 @@ $$
 \Pi_V
 =
 \{\{A,B\},\{C,D\}\}.
+% alt: Pi sub V equals the partition containing the sets A and B, and C and D.
 $$
 
 For the left pair, the centroid is $(0,0.5)$. The two squared distances to that centroid are both $0.25$. The right pair contributes the same amount. The total within-cluster sum of squares is therefore
@@ -133,6 +134,7 @@ $$
 \Pi_H
 =
 \{\{A,C\},\{B,D\}\}.
+% alt: Pi sub H equals the partition containing the sets A and C, and B and D.
 $$
 
 Each centroid lies halfway between $x=0$ and $x=4$, so the total distortion is
