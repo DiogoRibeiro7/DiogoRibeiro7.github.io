@@ -2,7 +2,7 @@ name: Internal link audit
 
 on:
   pull_request:
-    branches: ["master"]
+    branches: ["develop", "master"]
   workflow_dispatch:
 
 permissions:
